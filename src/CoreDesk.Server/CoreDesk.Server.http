@@ -1,0 +1,6 @@
+@CoreDesk.Server_HostAddress = http://localhost:5120
+
+GET {{CoreDesk.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
